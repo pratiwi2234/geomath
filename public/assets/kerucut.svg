@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <!-- LINGKARAN ALAS -->
+  <ellipse cx="200" cy="320" rx="100" ry="35" fill="none" stroke="white" stroke-width="2"/>
+
+  <!-- GARIS TINGGI -->
+  <line x1="200" y1="320" x2="200" y2="100" stroke="white" stroke-width="2"/>
+
+  <!-- SELIMUT / SISI LENGKUNG -->
+  <line x1="100" y1="320" x2="200" y2="100" stroke="white" stroke-width="2"/>
+  <line x1="300" y1="320" x2="200" y2="100" stroke="white" stroke-width="2"/>
+
+  <!-- LABEL-LABEL -->
+  <text x="205" y="210" font-size="14" font-family="Poppins, sans-serif" fill="orange" writing-mode="vertical-rl" transform="rotate(0,205,210)">Tinggi (t)</text>
+  
+  <text x="240" y="335" font-size="14" font-family="Poppins, sans-serif" fill="orange">Jari-jari (r)</text>
+
+  <text x="165" y="370" font-size="14" font-family="Poppins, sans-serif" fill="orange">Diameter (d)</text>
+
+  <text x="260" y="180" font-size="14" font-family="Poppins, sans-serif" fill="orange">Sisi / Selimut</text>
+
+  <!-- GARIS JARI-JARI -->
+  <line x1="200" y1="320" x2="300" y2="320" stroke="red" stroke-dasharray="5,3" stroke-width="1.5"/>
+  <!-- GARIS DIAMETER -->
+  <line x1="100" y1="320" x2="300" y2="320" stroke="black" stroke-dasharray="5,3" stroke-width="1.5"/>
+</svg>

@@ -1,0 +1,149 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: auto;
+  font-family: "Poppins", sans-serif;
+  overflow-x: hidden;
+}
+
+.balok-container {
+  position: relative;
+  width: 100vw;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  color: #03045e;
+  background: linear-gradient(135deg, #caf0f8, #90e0ef, #00b4d8);
+  background-size: 300% 300%;
+  animation: gradientShift 12s ease infinite;
+  padding: 140px 20px 80px;
+}
+
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.judul-balok {
+  font-size: 2.8rem;
+  font-weight: 700;
+  margin-bottom: 25px;
+  animation: glowPulse 3s ease-in-out infinite;
+}
+
+@keyframes glowPulse {
+  0%, 100% { text-shadow: 0 0 25px #fff, 0 0 50px #00b4d8; }
+  50% { text-shadow: 0 0 35px #90e0ef, 0 0 80px #00b4d8; }
+}
+
+.btn-kembali {
+  background-color: #0077b6;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 25px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-bottom: 40px;
+}
+
+.btn-kembali:hover {
+  background-color: #023e8a;
+  transform: scale(1.05);
+}
+
+.deskripsi-balok {
+  max-width: 850px;
+  font-size: 1.2rem;
+  color: #03045e;
+  line-height: 1.7;
+  margin-bottom: 50px;
+  text-align: justify;
+}
+
+.gambar-balok {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.label-gambar {
+  margin-top: 8px;
+  font-style: italic;
+  color: #023047;
+  font-size: 0.9rem;
+}
+
+.box-section {
+  width: 75%;
+  margin: 25px 0;
+  padding: 30px;
+  border-radius: 25px;
+  text-align: left;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+}
+
+.box-ciri { background: linear-gradient(135deg, #00b4d8, #48cae4); }
+.box-rumus { background: linear-gradient(135deg, #ffb703, #fb8500); }
+.box-eksperimen { background: linear-gradient(135deg, #06d6a0, #118ab2); }
+.box-soal { background: linear-gradient(135deg, #7209b7, #b5179e); }
+
+.box-section h2 {
+  margin-top: 0;
+  margin-bottom: 15px;
+  font-size: 1.4rem;
+  color: white;
+}
+
+.box-section ul {
+  margin: 0;
+  padding-left: 20px;
+  line-height: 1.8;
+  color: white;
+}
+
+input {
+  padding: 8px 12px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  width: 180px;
+  margin: 5px;
+}
+
+button {
+  padding: 8px 16px;
+  border-radius: 10px;
+  border: none;
+  background-color: #0096c7;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #0077b6;
+  transform: scale(1.03);
+}
+
+.footer-balok {
+  margin-top: 80px;
+  width: 100%;
+  text-align: center;
+  padding: 15px;
+  font-size: 0.9rem;
+  color: white;
+  background: #0077b6;
+}
+
+/* Responsif */
+@media (max-width: 768px) {
+  .judul-balok { font-size: 2rem; }
+  .deskripsi-balok { font-size: 1rem; text-align: left; }
+  .box-section { width: 90%; }
+  .balok-container { padding-top: 120px; }
+}

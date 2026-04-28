@@ -1,0 +1,93 @@
+<svg
+  width="350"
+  height="300"
+  viewBox="0 0 350 300"
+  xmlns="http://www.w3.org/2000/svg"
+>
+  <!-- 🔷 Bidang bawah -->
+  <polygon
+    points="80,200 200,200 260,140 140,140"
+    fill="#bde0fe"
+    stroke="#000"
+    stroke-width="2"
+  />
+
+  <!-- 🔷 Bidang atas -->
+  <polygon
+    points="140,140 260,140 260,60 140,60"
+    fill="#90e0ef"
+    stroke="#000"
+    stroke-width="2"
+  />
+
+  <!-- 🔷 Bidang kiri -->
+  <polygon
+    points="80,200 140,140 140,60 80,120"
+    fill="#48cae4"
+    stroke="#000"
+    stroke-width="2"
+  />
+
+  <!-- 🔹 Garis luar -->
+  <line x1="80" y1="200" x2="80" y2="120" stroke="#000" stroke-width="2" />
+  <line x1="260" y1="140" x2="260" y2="60" stroke="#000" stroke-width="2" />
+  <line x1="200" y1="200" x2="200" y2="120" stroke="#000" stroke-width="2" />
+  <line x1="200" y1="120" x2="260" y2="60" stroke="#000" stroke-width="2" />
+
+  <!-- ✅ Garis penghubung E–F -->
+  <line x1="80" y1="120" x2="200" y2="120" stroke="#000" stroke-width="2" />
+
+  <!-- ⚙️ Garis yang diubah menjadi putus-putus -->
+  <line x1="80" y1="200" x2="140" y2="140" stroke="#000" stroke-dasharray="5,4" stroke-width="2" /> <!-- AD -->
+  <line x1="140" y1="140" x2="260" y2="140" stroke="#000" stroke-dasharray="5,4" stroke-width="2" /> <!-- DC -->
+  <line x1="140" y1="140" x2="140" y2="60" stroke="#000" stroke-dasharray="5,4" stroke-width="2" /> <!-- DH -->
+
+  <!-- 🔴 Garis diagonal ruang (A–G) -->
+  <line x1="80" y1="200" x2="260" y2="60" stroke="red" stroke-dasharray="5,4" stroke-width="2" />
+  <text x="60" y="150" fill="red" font-size="12" font-weight="600">
+    Diagonal
+  </text>
+  <text x="60" y="165" fill="red" font-size="12" font-weight="600">
+    Ruang
+  </text>
+
+  <!-- ⚪ Garis diagonal sisi (B–G) -->
+  <line x1="200" y1="200" x2="260" y2="60" stroke="white" stroke-dasharray="5,4" stroke-width="2" />
+  <text x="265" y="120" fill="white" font-size="12" font-weight="600">
+    Diagonal
+  </text>
+  <text x="265" y="135" fill="white" font-size="12" font-weight="600">
+    Sisi
+  </text>
+
+  <!-- ⚫ Titik sudut -->
+  <circle cx="80" cy="200" r="3" fill="black" />
+  <circle cx="200" cy="200" r="3" fill="black" />
+  <circle cx="260" cy="140" r="3" fill="black" />
+  <circle cx="140" cy="140" r="3" fill="black" />
+  <circle cx="80" cy="120" r="3" fill="black" />
+  <circle cx="200" cy="120" r="3" fill="black" />
+  <circle cx="260" cy="60" r="3" fill="black" />
+  <circle cx="140" cy="60" r="3" fill="black" />
+
+  <!-- 🔠 Label titik -->
+  <text x="70" y="215" font-size="12" font-weight="600">A</text>
+  <text x="195" y="215" font-size="12" font-weight="600">B</text>
+  <text x="265" y="145" font-size="12" font-weight="600">C</text>
+  <text x="130" y="145" font-size="12" font-weight="600">D</text>
+  <text x="70" y="115" font-size="12" font-weight="600">E</text>
+  <text x="195" y="115" font-size="12" font-weight="600">F</text>
+  <text x="265" y="55" font-size="12" font-weight="600">G</text>
+  <text x="130" y="55" font-size="12" font-weight="600">H</text>
+
+  <!-- 🟦 Label sisi (di atas garis AB) -->
+  <text x="130" y="190" font-size="13" fill="orange">Sisi</text>
+
+  <!-- 🟩 Label rusuk (geser kanan) -->
+  <text x="275" y="95" font-size="12" fill="orange" transform="rotate(-40 275 95)">
+    Rusuk
+  </text>
+
+  <!-- 🔸 Label titik sudut (bawah titik A) -->
+  <text x="60" y="235" font-size="12" fill="orange">Titik Sudut</text>
+</svg>

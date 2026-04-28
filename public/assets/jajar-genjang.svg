@@ -1,0 +1,63 @@
+<svg
+  width="320"
+  height="240"
+  viewBox="0 0 320 240"
+  xmlns="http://www.w3.org/2000/svg"
+>
+  <!-- Background Transparan -->
+  <rect width="100%" height="100%" fill="none" />
+
+  <!-- Bentuk Jajar Genjang -->
+  <polygon
+    points="60,180 240,180 280,60 100,60"
+    fill="none"
+    stroke="#00e0ff"
+    stroke-width="3"
+    stroke-linejoin="round"
+  />
+
+  <!-- Garis Tinggi -->
+  <line
+    x1="100"
+    y1="60"
+    x2="100"
+    y2="180"
+    stroke="#ff66cc"
+    stroke-width="2"
+    stroke-dasharray="5,5"
+  />
+  <text x="110" y="120" font-size="14" fill="#ff66cc">t</text>
+
+  <!-- Titik Sudut -->
+  <circle cx="100" cy="60" r="5" fill="white" />
+  <circle cx="280" cy="60" r="5" fill="white" />
+  <circle cx="240" cy="180" r="5" fill="white" />
+  <circle cx="60" cy="180" r="5" fill="white" />
+
+  <!-- Label Sudut -->
+  <text x="90" y="50" font-size="16" fill="white" font-weight="bold">A</text>
+  <text x="285" y="55" font-size="16" fill="white" font-weight="bold">B</text>
+  <text x="245" y="200" font-size="16" fill="white" font-weight="bold">C</text>
+  <text x="45" y="200" font-size="16" fill="white" font-weight="bold">D</text>
+
+  <!-- Alas -->
+  <line x1="60" y1="185" x2="240" y2="185" stroke="#00b4d8" stroke-width="2" />
+  <text x="145" y="205" font-size="13" fill="#00b4d8">alas</text>
+
+  <!-- Tulisan sisi miring sejajar garis AD -->
+  <text
+    x="70"
+    y="120"
+    font-size="13"
+    fill="black"
+    transform="rotate(-69 70,120)"
+  >
+    sisi miring
+  </text>
+
+  <!-- Label Tinggi -->
+  <text x="110" y="145" font-size="11" fill="#ffcc00">tinggi (t)</text>
+
+  <!-- Label Titik Sudut -->
+  <text x="295" y="45" font-size="11" fill="#ffcc00">titik sudut</text>
+</svg>

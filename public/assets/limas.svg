@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 300">
+  <!-- Alas persegi -->
+  <polygon points="100,220 240,220 200,260 60,260" fill="none" stroke="black" stroke-width="2"/>
+
+  <!-- Sisi tegak -->
+  <line x1="60" y1="260" x2="150" y2="120" stroke="black" stroke-width="2"/>
+  <line x1="100" y1="220" x2="150" y2="120" stroke="black" stroke-width="2"/>
+  <line x1="240" y1="220" x2="150" y2="120" stroke="black" stroke-width="2"/>
+  <line x1="200" y1="260" x2="150" y2="120" stroke="black" stroke-width="2"/>
+
+  <!-- Garis bantu alas -->
+  <line x1="100" y1="220" x2="200" y2="260" stroke="gray" stroke-dasharray="4,3"/>
+  <line x1="240" y1="220" x2="60" y2="260" stroke="gray" stroke-dasharray="4,3"/>
+
+  <!-- Label titik -->
+  <text x="50" y="270" font-size="12">A</text>
+  <text x="95" y="215" font-size="12">B</text>
+  <text x="240" y="215" font-size="12">C</text>
+  <text x="205" y="275" font-size="12">D</text>
+  <text x="155" y="115" font-size="12">T</text>
+
+  <!-- Label elemen -->
+  <text x="145" y="95" font-size="12" font-weight="bold">Titik Puncak</text>
+  <text x="135" y="200" font-size="12" font-weight="bold">Tinggi (t)</text>
+  <line x1="150" y1="120" x2="150" y2="220" stroke="red" stroke-dasharray="4,3"/>
+  <text x="145" y="235" font-size="12" font-weight="bold">o</text>
+
+  <text x="120" y="275" font-size="12" font-weight="bold">Alas (ABCD)</text>
+</svg>

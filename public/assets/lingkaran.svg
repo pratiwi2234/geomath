@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <!-- 🔵 Lingkaran utama -->
+  <circle cx="200" cy="150" r="100" fill="none" stroke="white" stroke-width="2"/>
+
+  <!-- 🔹 Diameter AB -->
+  <line x1="100" y1="150" x2="300" y2="150" stroke="white" stroke-width="1.8"/>
+
+  <!-- 🔹 Garis bantu bawah (CD) -->
+  <line x1="105" y1="195" x2="295" y2="195" stroke="white" stroke-width="1.5"/>
+
+  <!-- 🔹 Garis apotema (OE) -->
+  <line x1="200" y1="150" x2="200" y2="195" stroke="white" stroke-width="1.5" stroke-dasharray="4 3"/>
+
+  <!-- 🔹 Jari-jari -->
+  <line x1="200" y1="150" x2="200" y2="50" stroke="white" stroke-width="1.5"/>
+  <line x1="200" y1="150" x2="295" y2="195" stroke="white" stroke-width="1.5"/>
+  <line x1="200" y1="150" x2="105" y2="195" stroke="white" stroke-width="1.5"/>
+
+  <!-- ⚫ Titik-titik -->
+  <circle cx="200" cy="150" r="3" fill="black"/> <!-- O -->
+  <circle cx="100" cy="150" r="3" fill="black"/> <!-- A -->
+  <circle cx="300" cy="150" r="3" fill="black"/> <!-- B -->
+  <circle cx="295" cy="195" r="3" fill="black"/> <!-- C -->
+  <circle cx="105" cy="195" r="3" fill="black"/> <!-- D -->
+  <circle cx="200" cy="195" r="3" fill="black"/> <!-- E -->
+
+  <!-- 🔠 Label Titik -->
+  <text x="192" y="145" font-size="12" fill="pink">O</text>
+  <text x="88" y="155" font-size="12" fill="pink">A</text>
+  <text x="305" y="155" font-size="12" fill="pink">B</text>
+  <text x="300" y="210" font-size="12" fill="pink">C</text>
+  <text x="95" y="210" font-size="12" fill="pink">D</text>
+  <text x="205" y="205" font-size="12" fill="pink">E</text>
+  <!-- 🏷️ Label Garis dan Area -->
+  <text x="180" y="135" font-size="12" fill="orange">Pusat (O)</text>
+  <text x="190" y="60" font-size="11" fill="orange">Jari-jari</text>
+  <text x="250" y="180" font-size="11" fill="orange">Jari-jari</text>
+  <text x="130" y="180" font-size="11" fill="orange">Jari-jari</text>
+
+  <!-- ✏️ Apotema bersusun (OE) -->
+  <text x="210" y="165" font-size="11" fill="orange" text-anchor="middle">
+    Apotema
+  </text>
+  <text x="210" y="178" font-size="10" fill="orange" text-anchor="middle">
+    (OE)
+  </text>
+
+  <!-- 🔹 Tembereng -->
+  <text x="185" y="230" font-size="12" fill="orange">Tembereng</text>
+
+  <!-- 🔹 Diameter (AB) — sekarang geser ke kiri atas dan bersusun -->
+  <text x="115" y="130" font-size="12" fill="orange" text-anchor="middle">
+    Diameter
+  </text>
+  <text x="115" y="143" font-size="11" fill="orange" text-anchor="middle">
+    (AB)
+  </text>
+
+  <!-- 🔹 Busur -->
+  <text x="220" y="260" font-size="12" fill="orange">Busur</text>
+
+  <!-- 🔹 Juring -->
+  <text x="250" y="90" font-size="12" fill="orange">Juring</text>
+</svg>

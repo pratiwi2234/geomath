@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+  <!-- Lingkaran atas -->
+  <ellipse cx="150" cy="80" rx="70" ry="20" fill="none" stroke="black" stroke-width="2"/>
+  <!-- Lingkaran bawah -->
+  <ellipse cx="150" cy="220" rx="70" ry="20" fill="none" stroke="black" stroke-width="2"/>
+
+  <!-- Sisi tegak (selimut) -->
+  <line x1="80" y1="80" x2="80" y2="220" stroke="black" stroke-width="2"/>
+  <line x1="220" y1="80" x2="220" y2="220" stroke="black" stroke-width="2"/>
+
+  <!-- Garis tinggi -->
+  <line x1="150" y1="80" x2="150" y2="220" stroke="red" stroke-dasharray="4,3"/>
+  <text x="155" y="150" font-size="12" fill="black" font-weight="bold">Tinggi (t)</text>
+
+  <!-- Label alas & tutup -->
+  <text x="140" y="60" font-size="12" font-weight="bold">Tutup</text>
+  <text x="140" y="250" font-size="12" font-weight="bold">Alas</text>
+
+  <!-- Label jari-jari -->
+  <line x1="150" y1="220" x2="220" y2="220" stroke="gray" stroke-dasharray="3,3"/>
+  <text x="180" y="235" font-size="12" fill="black">Jari-jari (r)</text>
+
+  <!-- Label selimut -->
+  <text x="235" y="150" font-size="12" fill="black" font-weight="bold" transform="rotate(90 235,150)">Selimut</text>
+</svg>

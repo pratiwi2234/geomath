@@ -1,0 +1,170 @@
+/* 🌐 RESET */
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  overflow-x: hidden;
+}
+
+/* 🌈 CONTAINER FULL CENTER */
+.quiz-container {
+  min-height: 100vh;
+  width: 100%;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* ⬅️ tengah vertikal */
+  align-items: center;     /* ⬅️ tengah horizontal */
+
+  text-align: center;
+  color: white;
+  padding: 20px;
+  box-sizing: border-box;
+
+  background: linear-gradient(135deg, #4361ee, #7209b7, #4cc9f0);
+  background-size: 300% 300%;
+  animation: gradientShift 12s ease infinite;
+}
+
+/* animasi background */
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* 🎮 JUDUL */
+.quiz-container h1 {
+  font-size: 2.3rem;
+  margin-bottom: 10px;
+}
+
+/* 📊 PROGRESS */
+.progress-bar {
+  width: 60%;
+  height: 10px;
+  background: rgba(255,255,255,0.3);
+  margin: 10px auto;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.progress {
+  height: 100%;
+  background: #00e0ff;
+  transition: width 0.4s ease;
+}
+
+/* ⏱ TIMER */
+.timer {
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+/* 📦 CARD SOAL (CENTER FIX) */
+.soal-card {
+  width: 100%;
+  max-width: 550px;
+
+  margin: 20px auto;
+  padding: 25px;
+
+  border-radius: 20px;
+  background: rgba(0, 0, 0, 0.35);
+  backdrop-filter: blur(10px);
+
+  box-shadow: 0 0 25px rgba(255,255,255,0.2);
+  animation: fadeIn 0.4s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+.soal-card h2 {
+  font-size: 1.3rem;
+}
+
+/* 🎯 OPSI (FIX WARNA) */
+.opsi-container {
+  margin-top: 20px;
+  display: grid;
+  gap: 12px;
+}
+
+.opsi {
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+
+  background: white;
+  color: black; /* ⬅️ FIX UTAMA */
+
+  font-weight: 600;
+  transition: 0.25s;
+}
+
+.opsi:hover {
+  transform: scale(1.04);
+  background: #f1f1f1;
+}
+
+/* ✅ BENAR */
+.opsi.benar {
+  background: #06d6a0;
+  color: black; /* tetap terbaca */
+}
+
+/* ❌ SALAH */
+.opsi.salah {
+  background: #ef476f;
+  color: white;
+}
+
+/* 💬 PENJELASAN */
+.penjelasan {
+  margin-top: 15px;
+  font-size: 0.95rem;
+  color: #f1f1f1;
+}
+
+/* 🏆 SKOR */
+.skor {
+  margin-top: 15px;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+/* 🔙 BUTTON */
+.btn-kembali {
+  margin-top: 20px;
+  padding: 10px 22px;
+
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+
+  background: #00b4d8;
+  color: white;
+
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn-kembali:hover {
+  background: #48cae4;
+  transform: scale(1.05);
+}
+
+/* 📱 RESPONSIVE */
+@media (max-width: 768px) {
+  .soal-card {
+    width: 95%;
+  }
+
+  .quiz-container h1 {
+    font-size: 1.7rem;
+  }
+}

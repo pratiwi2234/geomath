@@ -1,0 +1,37 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 400 400"
+  width="400"
+  height="400"
+>
+  <!-- 🌈 Latar belakang putih -->
+  <rect width="100%" height="100%" fill="white" />
+
+  <!-- 🔵 Lingkaran utama (permukaan bola) -->
+  <circle cx="200" cy="200" r="120" fill="#b3e5fc" stroke="#0288d1" stroke-width="2" />
+
+  <!-- 🔘 Titik pusat -->
+  <circle cx="200" cy="200" r="4" fill="#000" />
+  <text x="210" y="195" font-size="14" fill="#000">O</text>
+
+  <!-- ➖ Diameter -->
+  <line x1="80" y1="200" x2="320" y2="200" stroke="#000" stroke-width="2" />
+  <circle cx="80" cy="200" r="4" fill="#000" />
+  <circle cx="320" cy="200" r="4" fill="#000" />
+
+  <!-- Label Diameter -->
+  <text x="130" y="185" font-size="14" fill="#000">Diameter (d)</text>
+
+  <!-- ➖ Jari-jari -->
+  <line x1="200" y1="200" x2="200" y2="80" stroke="#000" stroke-width="2" />
+  <circle cx="200" cy="80" r="4" fill="#000" />
+
+  <!-- Label Jari-jari -->
+  <text x="205" y="140" font-size="14" fill="#000">Jari-jari (r)</text>
+
+  <!-- 🔹 Elips bantu untuk efek 3D -->
+  <ellipse cx="200" cy="200" rx="120" ry="40" fill="none" stroke="#0288d1" stroke-dasharray="5,5" />
+
+  <!-- 🔹 Label Sisi / Selimut -->
+  <text x="100" y="90" font-size="14" fill="#000">Sisi / Selimut</text>
+</svg>

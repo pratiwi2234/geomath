@@ -1,0 +1,225 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: auto;
+  overflow-x: hidden;
+  font-family: "Poppins", sans-serif;
+}
+
+/* 🌈 Container utama */
+.sudut-container {
+  position: relative;
+  width: 100vw;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  color: white;
+  background: linear-gradient(135deg, #3a0ca3, #7209b7, #4361ee, #4cc9f0);
+  background-size: 300% 300%;
+  animation: gradientShift 12s ease infinite;
+  box-sizing: border-box;
+  padding: 160px 20px 100px;
+  overflow-y: visible;
+}
+
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* ✨ Sparkle efek bintang */
+.sparkle {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: white;
+  opacity: 0.8;
+  animation: orbit 6s linear infinite;
+  pointer-events: none;
+}
+
+@keyframes orbit {
+  0% { transform: rotate(0deg) translateX(15px) rotate(0deg); }
+  100% { transform: rotate(360deg) translateX(15px) rotate(-360deg); }
+}
+
+/* 🔤 Judul utama */
+.judul-sudut {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 25px;
+  animation: glowPulse 3s ease-in-out infinite;
+}
+
+@keyframes glowPulse {
+  0%, 100% { text-shadow: 0 0 25px #fff, 0 0 50px #00e0ff; }
+  50% { text-shadow: 0 0 35px #ff66cc, 0 0 80px #00ffff; }
+}
+
+/* 🧭 Tombol kembali */
+.btn-kembali {
+  background-color: #00b4d8;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 25px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-bottom: 40px;
+}
+
+.btn-kembali:hover {
+  background-color: #0096c7;
+  transform: scale(1.05);
+}
+
+/* 📖 Deskripsi */
+.deskripsi-sudut {
+  max-width: 850px;
+  font-size: 1.2rem;
+  color: #f1f1f1;
+  line-height: 1.7;
+  margin-bottom: 50px;
+  text-align: justify;
+}
+
+/* 🎴 Grid Kartu Sudut */
+.materi-sudut-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  width: 100%;
+  padding: 30px 20px 60px;
+}
+
+/* 🧩 Kartu Sudut */
+.sudut-card {
+  width: 290px;
+  min-height: 360px;
+  border-radius: 20px;
+  color: white;
+  text-align: center;
+  padding: 25px;
+  transition: all 0.4s ease;
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+  box-shadow: 0 0 25px rgba(255, 255, 255, 0.25);
+  animation: pulseCard 4s ease-in-out infinite;
+}
+
+@keyframes pulseCard {
+  0%, 100% { transform: scale(1); box-shadow: 0 0 25px rgba(255,255,255,0.2); }
+  50% { transform: scale(1.05); box-shadow: 0 0 40px rgba(255,255,255,0.6); }
+}
+
+.sudut-card:hover {
+  transform: scale(1.07);
+  box-shadow: 0 0 45px rgba(255, 255, 255, 0.7);
+}
+
+.sudut-card h2 {
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+  text-shadow: 0 0 10px rgba(255,255,255,0.8);
+}
+
+.sudut-card p {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #fdfdfd;
+  margin-bottom: 20px;
+}
+
+/* 🎯 Area simulasi sudut */
+.simulasi-sudut {
+  position: relative;
+  width: 180px;
+  height: 180px;
+  margin: 0 auto 20px;
+  border: 2px dashed rgba(255, 255, 255, 0.4);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255,255,255,0.05);
+}
+
+.garis {
+  position: absolute;
+  width: 70px;
+  height: 3px;
+  background: white;
+  transform-origin: left center;
+}
+
+.garis.dasar {
+  transform: rotate(0deg);
+}
+
+.label-sudut {
+  position: absolute;
+  top: 75px;
+  left: 85px;
+  background: rgba(0, 0, 0, 0.4);
+  padding: 5px 10px;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 1.1rem;
+  color: #fff;
+}
+
+/* 🎚️ Slider */
+.slider-sudut {
+  width: 80%;
+  margin-top: 10px;
+  appearance: none;
+  height: 8px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.5);
+  outline: none;
+  cursor: pointer;
+}
+
+.slider-sudut::-webkit-slider-thumb {
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  background: #fff;
+  border-radius: 50%;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.8);
+}
+
+/* 🧭 Instruksi */
+.instruksi {
+  margin-top: 10px;
+  font-size: 0.95rem;
+  color: #f1f1f1;
+}
+
+/* 🦶 Footer */
+.footer-sudut {
+  margin-top: 60px;
+  width: 100%;
+  text-align: center;
+  padding: 15px;
+  font-size: 0.9rem;
+  color: #fff;
+  opacity: 0.8;
+  background: rgba(0, 0, 0, 0.15);
+}
+
+/* 📱 Responsif */
+@media (max-width: 768px) {
+  .judul-sudut { font-size: 2rem; margin-top: 40px; }
+  .deskripsi-sudut { font-size: 1rem; }
+  .sudut-card { width: 90%; height: auto; }
+  .sudut-container { padding-top: 120px; }
+}

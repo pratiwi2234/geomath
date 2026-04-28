@@ -1,0 +1,162 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: auto;
+  overflow-x: hidden;
+  font-family: "Poppins", sans-serif;
+}
+
+/* 🌈 Container utama */
+.login-container {
+  position: relative;
+  width: 100vw;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  background: linear-gradient(135deg, #3a0ca3, #7209b7, #4361ee, #4cc9f0);
+  background-size: 300% 300%;
+  animation: gradientShift 12s ease infinite;
+  box-sizing: border-box;
+  overflow: hidden;
+  padding: 100px 20px;
+}
+
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* ✨ Sparkle efek bintang */
+.sparkle {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: white;
+  opacity: 0.8;
+  animation: orbit 6s linear infinite;
+  pointer-events: none;
+}
+
+@keyframes orbit {
+  0% { transform: rotate(0deg) translateX(15px) rotate(0deg); }
+  100% { transform: rotate(360deg) translateX(15px) rotate(-360deg); }
+}
+
+/* 🧭 Kotak login */
+.login-box {
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(12px);
+  border-radius: 25px;
+  padding: 50px 40px;
+  box-shadow: 0 0 35px rgba(255, 255, 255, 0.2);
+  width: 90%;
+  max-width: 420px;
+  text-align: center;
+  animation: fadeInUp 1s ease;
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* 🔤 Judul */
+.login-title {
+  font-size: 2.6rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  animation: glowPulse 3s ease-in-out infinite;
+}
+
+@keyframes glowPulse {
+  0%, 100% { text-shadow: 0 0 25px #fff, 0 0 50px #00e0ff; }
+  50% { text-shadow: 0 0 35px #ff66cc, 0 0 80px #00ffff; }
+}
+
+/* 📧 Input */
+.login-box input {
+  width: 100%;
+  padding: 12px 15px;
+  margin: 10px 0;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #333;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.2);
+}
+
+/* 🔐 Tombol login */
+.login-button {
+  background-color: #00b4d8;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 25px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+  margin-top: 15px;
+  width: 100%;
+}
+
+.login-button:hover {
+  background-color: #0096c7;
+  transform: scale(1.05);
+}
+
+/* 🧭 Link daftar */
+.login-footer {
+  margin-top: 20px;
+  color: #fff;
+  font-size: 0.95rem;
+}
+
+.login-footer a {
+  color: #00e0ff;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.login-footer a:hover {
+  text-decoration: underline;
+}
+
+/* ⚠️ Pesan error */
+.login-error {
+  color: #ffcccc;
+  font-size: 0.9rem;
+  margin-top: 10px;
+}
+
+/* 🦶 Footer */
+.login-credit {
+  margin-top: 40px;
+  font-size: 0.85rem;
+  color: #f1f1f1;
+  opacity: 0.8;
+}
+
+/* 📱 Responsif */
+@media (max-width: 768px) {
+  .login-title {
+    font-size: 2rem;
+  }
+
+  .login-box {
+    padding: 35px 25px;
+  }
+
+  .login-button {
+    font-size: 0.9rem;
+  }
+}

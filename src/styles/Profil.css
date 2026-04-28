@@ -1,0 +1,57 @@
+/* 📂 src/styles/Profil.css */
+.profil-container {
+  background: linear-gradient(135deg, #3a0ca3, #7209b7, #4cc9f0);
+  min-height: 100vh;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+  padding: 40px;
+}
+
+.judul-profil {
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+  animation: glow 3s ease-in-out infinite;
+}
+
+@keyframes glow {
+  0%, 100% { text-shadow: 0 0 25px #fff, 0 0 50px #00e0ff; }
+  50% { text-shadow: 0 0 40px #ff66cc, 0 0 80px #00ffff; }
+}
+
+.profil-card {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 30px 50px;
+  border-radius: 15px;
+  box-shadow: 0 0 25px rgba(255, 255, 255, 0.2);
+  width: 350px;
+  text-align: left;
+  font-size: 1.1rem;
+  line-height: 1.8;
+}
+
+.btn-kembali {
+  margin-top: 30px;
+  background-color: #00b4d8;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 12px;
+  color: white;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn-kembali:hover {
+  background-color: #48cae4;
+  transform: scale(1.05);
+}
+
+.loading-text {
+  color: #eee;
+  font-size: 1.2rem;
+}

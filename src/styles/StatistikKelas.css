@@ -1,0 +1,133 @@
+/* ============================= */
+/* CONTAINER UTAMA */
+/* ============================= */
+
+.berlatih-container {
+  padding: 40px;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #e0f7fa, #f8f9fa);
+  font-family: "Segoe UI", sans-serif;
+}
+
+.berlatih-container h1 {
+  text-align: center;
+  margin-bottom: 40px;
+  color: #073b4c;
+}
+
+.berlatih-container h2 {
+  text-align: center;
+  color: #073b4c;
+}
+
+/* ============================= */
+/* CARD DATA KELAS */
+/* ============================= */
+
+.dashboard-grid {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.soal-card {
+  background: white;
+  padding: 25px;
+  width: 260px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: 0.3s ease;
+}
+
+.soal-card:hover {
+  transform: translateY(-5px);
+}
+
+.rata-card h3 {
+  margin-bottom: 15px;
+  color: #118ab2;
+}
+
+.rata-card p {
+  margin: 8px 0;
+  font-weight: 500;
+}
+
+/* ============================= */
+/* GRAFIK CUSTOM */
+/* ============================= */
+
+.custom-chart {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 100px;
+  margin-top: 50px;
+  height: 320px;
+  padding: 20px;
+}
+
+.chart-bar-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.chart-bar {
+  width: 100px;
+  border-radius: 20px 20px 0 0;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+  transition: height 1s ease;
+  animation: growBar 1.5s ease forwards;
+  position: relative;
+}
+
+.chart-bar span {
+  margin-bottom: 12px;
+  font-size: 18px;
+}
+
+/* Warna Kelas 5 */
+.kelas5-bar {
+  background: linear-gradient(180deg, #06d6a0, #118ab2);
+}
+
+/* Warna Kelas 6 */
+.kelas6-bar {
+  background: linear-gradient(180deg, #ff6f61, #ff9966);
+}
+
+/* Animasi naik */
+@keyframes growBar {
+  from {
+    height: 0;
+  }
+}
+
+/* ============================= */
+/* BUTTON */
+/* ============================= */
+
+.btn-kembali {
+  display: block;
+  margin: 50px auto 0;
+  padding: 12px 25px;
+  border: none;
+  background: #ef476f;
+  color: white;
+  font-size: 15px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.btn-kembali:hover {
+  background: #d43d63;
+  transform: scale(1.05);
+}

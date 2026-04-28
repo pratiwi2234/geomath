@@ -1,0 +1,93 @@
+.sudut-card {
+  width: 320px;
+  min-height: 340px;
+  border-radius: 20px;
+  color: white;
+  text-align: center;
+  padding: 25px;
+  position: relative;
+  box-shadow: 0 0 25px rgba(255, 255, 255, 0.25);
+  transition: all 0.4s ease;
+  overflow: hidden;
+}
+
+.sudut-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 40px rgba(255, 255, 255, 0.5);
+}
+
+.sudut-card h2 {
+  font-size: 1.6rem;
+  margin-bottom: 8px;
+}
+
+.sudut-card p {
+  font-size: 1rem;
+  margin-bottom: 15px;
+  color: #fdfdfd;
+}
+
+/* 🎯 Area simulasi sudut */
+.simulasi-sudut {
+  position: relative;
+  width: 180px;
+  height: 180px;
+  margin: 20px auto;
+  border: 2px dashed rgba(255, 255, 255, 0.4);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.garis {
+  position: absolute;
+  width: 70px;
+  height: 3px;
+  background: white;
+  transform-origin: left center;
+}
+
+.garis.dasar {
+  transform: rotate(0deg);
+}
+
+.label-sudut {
+  position: absolute;
+  top: 75px;
+  left: 85px;
+  background: rgba(0, 0, 0, 0.4);
+  padding: 5px 10px;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 1.1rem;
+  color: #fff;
+}
+
+/* 🎚️ Slider */
+.slider-sudut {
+  width: 80%;
+  margin-top: 10px;
+  appearance: none;
+  height: 8px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.5);
+  outline: none;
+  cursor: pointer;
+}
+
+.slider-sudut::-webkit-slider-thumb {
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  background: #fff;
+  border-radius: 50%;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.8);
+}
+
+/* 🧭 Instruksi */
+.instruksi {
+  margin-top: 10px;
+  font-size: 0.95rem;
+  color: #f1f1f1;
+}

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <!-- Alas segitiga -->
+  <polygon points="80,220 220,220 150,160" fill="none" stroke="black" stroke-width="2"/>
+  <!-- Tutup segitiga -->
+  <polygon points="130,120 270,120 200,60" fill="none" stroke="black" stroke-width="2"/>
+
+  <!-- Rusuk tegak -->
+  <line x1="80" y1="220" x2="130" y2="120" stroke="black" stroke-width="2"/>
+  <line x1="220" y1="220" x2="270" y2="120" stroke="black" stroke-width="2"/>
+  <line x1="150" y1="160" x2="200" y2="60" stroke="black" stroke-width="2"/>
+
+  <!-- Garis bantu -->
+  <line x1="80" y1="220" x2="220" y2="220" stroke="gray" stroke-dasharray="4,3"/>
+  <line x1="130" y1="120" x2="270" y2="120" stroke="gray" stroke-dasharray="4,3"/>
+
+  <!-- Label titik -->
+  <text x="65" y="230" font-size="12">A</text>
+  <text x="220" y="235" font-size="12">B</text>
+  <text x="140" y="155" font-size="12">C</text>
+  <text x="125" y="115" font-size="12">D</text>
+  <text x="275" y="115" font-size="12">E</text>
+  <text x="190" y="55" font-size="12">F</text>
+
+  <!-- Label elemen -->
+  <text x="140" y="250" font-size="12" font-weight="bold">Sisi (ABC)</text>
+  <text x="180" y="35" font-size="12" font-weight="bold">Sisi (DEF)</text>
+  <text x="230" y="160" font-size="12" font-weight="bold">Rusuk</text>
+  <text x="240" y="180" font-size="12">(t)</text>
+</svg>

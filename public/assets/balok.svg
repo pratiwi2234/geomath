@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 320">
+  <style>
+    .garis { stroke: #000; stroke-width: 2; fill: none; }
+    .putus { stroke: #000; stroke-width: 2; stroke-dasharray: 5 5; fill: none; }
+    .putus-merah { stroke: red; stroke-width: 2; stroke-dasharray: 6 5; fill: none; }
+    .putus-putih { stroke: #ffffff; stroke-width: 2; stroke-dasharray: 6 5; fill: none; }
+    .titik { fill: #000; }
+    .label { font-family: 'Poppins', sans-serif; font-size: 12px; fill: #000; }
+    .label-diagonal { font-family: 'Poppins', sans-serif; font-size: 11px; fill: red; font-weight: 600; }
+    .label-diagonal-putih { font-family: 'Poppins', sans-serif; font-size: 11px; fill: #333; font-weight: 600; }
+  </style>
+
+  <!-- Titik depan bawah -->
+  <circle cx="100" cy="230" r="3" class="titik"/>
+  <text x="90" y="245" class="label">A</text>
+
+  <circle cx="260" cy="230" r="3" class="titik"/>
+  <text x="265" y="245" class="label">B</text>
+
+  <circle cx="260" cy="140" r="3" class="titik"/>
+  <text x="265" y="135" class="label">C</text>
+
+  <circle cx="100" cy="140" r="3" class="titik"/>
+  <text x="85" y="135" class="label">D</text>
+
+  <!-- Titik belakang atas -->
+  <circle cx="150" cy="90" r="3" class="titik"/>
+  <text x="140" y="80" class="label">E</text>
+
+  <circle cx="310" cy="90" r="3" class="titik"/>
+  <text x="315" y="80" class="label">F</text>
+
+  <circle cx="310" cy="180" r="3" class="titik"/>
+  <text x="315" y="190" class="label">G</text>
+
+  <circle cx="150" cy="180" r="3" class="titik"/>
+  <text x="140" y="190" class="label">H</text>
+
+  <!-- Garis sisi depan -->
+  <line x1="100" y1="230" x2="260" y2="230" class="garis"/> <!-- AB -->
+  <line x1="260" y1="230" x2="260" y2="140" class="garis"/> <!-- BC -->
+  <line x1="260" y1="140" x2="100" y2="140" class="garis"/> <!-- CD -->
+  <line x1="100" y1="140" x2="100" y2="230" class="garis"/> <!-- DA -->
+
+  <!-- Garis sisi belakang -->
+  <line x1="150" y1="180" x2="310" y2="180" class="garis"/> <!-- HG -->
+  <line x1="310" y1="180" x2="310" y2="90" class="garis"/> <!-- GF -->
+  <line x1="310" y1="90" x2="150" y2="90" class="garis"/> <!-- FE -->
+  <line x1="150" y1="90" x2="150" y2="180" class="garis"/> <!-- EH -->
+
+  <!-- Garis penghubung depan-belakang -->
+  <line x1="100" y1="230" x2="150" y2="180" class="garis"/> <!-- AH -->
+  <line x1="260" y1="230" x2="310" y2="180" class="garis"/> <!-- BG -->
+  <line x1="260" y1="140" x2="310" y2="90" class="garis"/> <!-- CF -->
+  <line x1="100" y1="140" x2="150" y2="90" class="garis"/> <!-- DE -->
+
+  <!-- Garis putus-putus tambahan -->
+  <line x1="100" y1="230" x2="310" y2="90" class="putus-merah"/> <!-- A-F diagonal ruang -->
+  <line x1="100" y1="140" x2="310" y2="90" class="putus-putih"/> <!-- D-F diagonal sisi -->
+
+  <!-- Label dimensi -->
+  <text x="170" y="240" class="label">Panjang (p)</text>
+  <text x="280" y="190" class="label" transform="rotate(-90 280,190)">Tinggi (t)</text>
+  <text x="125" y="165" class="label" transform="rotate(-35 125,165)">Lebar (l)</text>
+
+  <!-- Label diagonal ruang (merah, bersusun kebawah) -->
+  <text x="180" y="160" class="label-diagonal">
+    <tspan x="180" dy="0">Diagonal</tspan>
+    <tspan x="180" dy="13">Ruang (AF)</tspan>
+  </text>
+
+  <!-- Label diagonal sisi (putih, bersusun kebawah) -->
+  <text x="200" y="115" class="label-diagonal-putih">
+    <tspan x="200" dy="0">Diagonal</tspan>
+    <tspan x="200" dy="13">Sisi (DF)</tspan>
+  </text>
+</svg>

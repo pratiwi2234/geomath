@@ -1,0 +1,176 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: auto;
+  overflow-x: hidden;
+  font-family: "Poppins", sans-serif;
+}
+
+/* 🌈 Tampilan sesuai Dashboard */
+.kubus-container {
+  position: relative;
+  width: 100vw;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  color: white;
+  background: linear-gradient(135deg, #3a0ca3, #7209b7, #4361ee, #4cc9f0);
+  background-size: 300% 300%;
+  animation: gradientShift 12s ease infinite;
+  box-sizing: border-box;
+  padding: 160px 20px 100px;
+  overflow-y: visible;
+}
+
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Judul */
+.judul-kubus {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 25px;
+  animation: glowPulse 3s ease-in-out infinite;
+}
+
+@keyframes glowPulse {
+  0%, 100% { text-shadow: 0 0 25px #fff, 0 0 50px #00e0ff; }
+  50% { text-shadow: 0 0 35px #ff66cc, 0 0 80px #00ffff; }
+}
+
+/* Tombol Kembali */
+.btn-kembali {
+  background-color: #00b4d8;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 25px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-bottom: 40px;
+}
+
+.btn-kembali:hover {
+  background-color: #0096c7;
+  transform: scale(1.05);
+}
+
+/* Deskripsi */
+.deskripsi-kubus {
+  max-width: 850px;
+  font-size: 1.2rem;
+  color: #f1f1f1;
+  line-height: 1.7;
+  margin-bottom: 50px;
+  text-align: justify;
+}
+
+/* Gambar Kubus */
+.gambar-kubus {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.label-gambar {
+  margin-top: 10px;
+  font-style: italic;
+  color: #e0e0e0;
+  font-size: 0.9rem;
+}
+
+/* Box Konten */
+.box-section {
+  width: 75%;
+  margin: 25px 0;
+  padding: 30px;
+  border-radius: 25px;
+  text-align: left;
+  color: white;
+  box-shadow: 0 0 30px rgba(255, 255, 255, 0.2);
+}
+
+.box-ciri { background: linear-gradient(135deg, #00b4d8, #48cae4); }
+.box-rumus { background: linear-gradient(135deg, #ff6f61, #ff9966); }
+.box-eksperimen { background: linear-gradient(135deg, #06d6a0, #118ab2); }
+.box-soal { background: linear-gradient(135deg, #7209b7, #b5179e); }
+
+.box-section h2 {
+  margin-top: 0;
+  margin-bottom: 15px;
+  font-size: 1.4rem;
+}
+
+.box-section ul {
+  margin: 0;
+  padding-left: 20px;
+  line-height: 1.8;
+}
+
+/* Input Eksperimen */
+input {
+  padding: 8px 12px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  width: 180px;
+  margin-right: 10px;
+  font-family: "Poppins", sans-serif;
+}
+
+button {
+  padding: 8px 16px;
+  border-radius: 10px;
+  border: none;
+  background-color: #4cc9f0;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #4895ef;
+  transform: scale(1.03);
+}
+
+/* Sparkle */
+.sparkle {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: white;
+  opacity: 0.8;
+  animation: orbit 5s linear infinite;
+}
+
+@keyframes orbit {
+  0% { transform: rotate(0deg) translateX(15px) rotate(0deg); }
+  100% { transform: rotate(360deg) translateX(15px) rotate(-360deg); }
+}
+
+/* Footer */
+.footer-kubus {
+  margin-top: 80px;
+  width: 100%;
+  text-align: center;
+  padding: 15px;
+  font-size: 0.9rem;
+  color: #fff;
+  opacity: 0.8;
+}
+
+/* Responsif */
+@media (max-width: 768px) {
+  .judul-kubus { font-size: 2rem; }
+  .deskripsi-kubus { font-size: 1rem; text-align: left; }
+  .box-section { width: 90%; }
+  .kubus-container { padding-top: 120px; }
+}
